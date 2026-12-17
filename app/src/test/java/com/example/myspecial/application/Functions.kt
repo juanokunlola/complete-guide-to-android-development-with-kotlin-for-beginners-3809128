@@ -3,6 +3,7 @@ package com.example.myspecial.application
 import org.junit.Test
 
 // TODO: Create the multiply function with `left` and `right`
+
 fun multiply(left: Int, right: Int = 1) : Int {
     return left * right
 }
